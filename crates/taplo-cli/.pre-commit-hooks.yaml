@@ -1,0 +1,16 @@
+  - id: taplo-format
+    alias: taplo
+    name: taplo-format
+    description: Format TOML documents
+    entry: taplo
+    language: rust
+    types: [toml]
+    args: [format]
+
+  - id: taplo-lint
+    name: taplo-lint
+    description: Lint TOML documents
+    entry: taplo
+    language: rust
+    types: [toml]
+    args: [lint --default-schema-catalogs]
